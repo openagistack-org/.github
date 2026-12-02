@@ -10,6 +10,8 @@
 *Give your AI the context your people already carry.*
 
 
+**Two products.** [**Open AGI Stack Semantics**](https://openagistack-semantics.github.io), the end-to-end semantic intelligence layer, which includes [**Open AGI Stack SenseGraph**](https://openagistack-sensegraph.github.io), the query-to-understanding layer that grounds a chat in governed concepts.
+
 ### Start with ready-made ontology starter packs, such as Enterprise Core and Industry related packs like Healthcare Core, written in Turtle or RDF/XML. Then shape them into a semantic intelligence that is fully yours.
 
 ------------------------------------------------------------------------------------------------------------------------------------
