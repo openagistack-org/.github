@@ -1,7 +1,7 @@
 name: Build slider
 on:
   push:
-    paths: [slides.md, build.py, "images/**", .github/workflows/slider.yml]
+    paths: [slides.md, build.py, "assets/sliders/**", .github/workflows/slider.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 build.py
+      - run: python3 -m pip install --quiet pillow && python3 build.py
       - run: |
           git config user.name "Amit Puri"
           git config user.email "amitpuri.pro@gmail.com"
